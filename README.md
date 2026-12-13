@@ -1,6 +1,6 @@
 <div align="center">
 
-# Hi, I'm Morteza Mohasebati 👋
+#  Morteza Mohasebati 👋
 
 **Computer Engineer · ML Enthusiast · Web Developer**
 
